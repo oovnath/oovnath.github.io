@@ -1,132 +1,182 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy – Arrow Silhouette Escape</title>
-<meta name="description" content="Privacy Policy for the Android game Arrow Silhouette Escape by Abrik.">
-<style>
-  :root {
-    --bg: #fbfaf8;
-    --surface: #ffffff;
-    --text: #1f2430;
-    --muted: #5b6270;
-    --accent: #1d4ed8;
-    --rule: #dcdfe5;
-  }
-  @media (prefers-color-scheme: dark) {
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff0e5">
+  <meta name="description" content="Privacy policy and advertising data practices for Arrow Silhouette Escape, intended for teen and adult audiences aged 13 and older.">
+  <title>Privacy Policy | Arrow Silhouette Escape</title>
+  <style>
     :root {
-      --bg: #14161b;
-      --surface: #1b1e25;
-      --text: #e8eaee;
-      --muted: #a2a8b4;
-      --accent: #8fb0ff;
-      --rule: #2d313a;
+      color-scheme: light;
+      --ink: #231942;
+      --paper: #fff8ee;
+      --peach: #fff0e5;
+      --lilac: #ede4ff;
+      --mint: #dff7f3;
+      --rose: #ff9aa2;
+      --green: #38a889;
+      --line: rgba(35, 25, 66, .16);
+      --shadow: 0 12px 32px rgba(35, 25, 66, .10);
     }
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 1.0625rem;
-    line-height: 1.7;
-  }
-  main {
-    max-width: 44rem;
-    margin: 0 auto;
-    padding: 2.5rem 1.25rem 4rem;
-  }
-  h1, h2 {
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    line-height: 1.25;
-    letter-spacing: -0.01em;
-  }
-  h1 { font-size: 2rem; margin: 0 0 1.25rem; }
-  h2 {
-    font-size: 1.25rem;
-    margin: 2.5rem 0 0.75rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--rule);
-  }
-  p { margin: 0 0 1rem; }
-  ul { margin: 0 0 1rem; padding-left: 1.4rem; }
-  li { margin-bottom: 0.4rem; }
-  a { color: var(--accent); text-underline-offset: 2px; overflow-wrap: anywhere; }
-  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
-  .meta {
-    background: var(--surface);
-    border: 1px solid var(--rule);
-    border-radius: 6px;
-    padding: 1rem 1.25rem;
-    margin-bottom: 1.75rem;
-    font-size: 0.97rem;
-  }
-  .meta p { margin: 0 0 0.25rem; }
-  .meta p:last-child { margin-bottom: 0; }
-  .meta span { color: var(--muted); }
-  @media (max-width: 480px) {
-    body { font-size: 1rem; }
-    h1 { font-size: 1.65rem; }
-  }
-</style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: linear-gradient(145deg, var(--peach), var(--lilac) 52%, var(--mint));
+      font-family: "Trebuchet MS", "Avenir Next", Avenir, system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+    a { color: #51358b; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #7b3f72; }
+    a:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; border-radius: 4px; }
+    .page { width: min(100% - 32px, 920px); margin: 0 auto; padding: 48px 0 64px; }
+    .hero, .card {
+      background: rgba(255, 248, 238, .94);
+      border: 2px solid rgba(35, 25, 66, .12);
+      border-radius: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero { position: relative; overflow: hidden; padding: clamp(28px, 6vw, 58px); margin-bottom: 22px; }
+    .hero::after {
+      content: ""; position: absolute; width: 180px; height: 180px; right: -42px; top: -54px;
+      border-radius: 50%; background: rgba(255, 154, 162, .25); box-shadow: -36px 54px 0 rgba(181, 234, 215, .35);
+      pointer-events: none;
+    }
+    .eyebrow { margin: 0 0 8px; color: #685296; font-size: .78rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    h1, h2 { line-height: 1.2; }
+    h1 { position: relative; z-index: 1; max-width: 680px; margin: 0; font-size: clamp(2rem, 6vw, 3.25rem); letter-spacing: -.04em; }
+    .intro { position: relative; z-index: 1; max-width: 680px; margin: 18px 0 0; font-size: 1.08rem; }
+    .meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .pill { display: inline-block; padding: 7px 13px; border: 1px solid var(--line); border-radius: 999px; background: white; font-size: .88rem; font-weight: 700; }
+    .site-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    .site-nav a { display: inline-block; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255, 255, 255, .8); font-size: .92rem; font-weight: 800; text-decoration: none; }
+    .site-nav a[aria-current="page"] { background: var(--ink); color: var(--paper); }
+    .card { padding: clamp(22px, 4vw, 36px); margin: 18px 0; }
+    h2 { margin: 0 0 14px; font-size: clamp(1.35rem, 4vw, 1.75rem); letter-spacing: -.02em; }
+    p { margin: 0 0 14px; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 10px 0 0; padding-left: 1.3rem; }
+    li { margin: 8px 0; padding-left: 3px; }
+    .notice { border-left: 5px solid var(--green); background: rgba(223, 247, 243, .78); border-radius: 12px; padding: 16px 18px; margin-top: 18px; }
+    .notice strong { display: block; margin-bottom: 4px; }
+    .contact { background: linear-gradient(120deg, rgba(237, 228, 255, .9), rgba(255, 240, 229, .9)); }
+    footer { margin-top: 28px; padding: 20px 8px 0; text-align: center; font-size: .9rem; }
+    .footer-label {
+      width: fit-content;
+      max-width: 100%;
+      margin: 20px auto 0;
+    }
+    .footer-label::before {
+      content: "";
+      display: block;
+      width: 100%;
+      height: 4px;
+      margin-bottom: 10px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #ff9aa2, #ffdac1, #ffe066, #b5ead7, #c7ceea, #ff85a1);
+      box-shadow: 0 2px 0 rgba(35, 25, 66, .12), inset 0 1px 0 rgba(255, 255, 255, .7);
+    }
+    @media (max-width: 600px) {
+      .page { width: min(100% - 20px, 920px); padding: 20px 0 36px; }
+      .hero, .card { border-radius: 20px; }
+      .hero { margin-bottom: 14px; }
+      .card { margin: 12px 0; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      html { scroll-behavior: smooth; }
+    }
+  </style>
 </head>
 <body>
-<main>
-  <h1>Privacy Policy for Arrow Silhouette Escape</h1>
+  <main class="page">
+    <header class="hero">
+      <p class="eyebrow">Arrow Silhouette Escape</p>
+      <h1>Privacy Policy</h1>
+      <p class="intro">This page explains what information the Android game uses, what stays on your device, and how advertising works. Arrow Silhouette Escape is not designed for children and is intended for ages 13 and older.</p>
+      <div class="meta" aria-label="Policy details">
+        <span class="pill">Effective: December 13, 2026</span>
+        <span class="pill">Last updated: December 13, 2026</span>
+        <span class="pill">Not designed for children · Ages 13+</span>
+      </div>
+      <nav class="site-nav" aria-label="Legal pages">
+        <a href="privacy-policy.html" aria-current="page">Privacy Policy</a>
+        <a href="terms-and-conditions.html">Terms and Conditions</a>
+      </nav>
+    </header>
 
-  <div class="meta">
-    <p><span>Effective date:</span> December 13, 2026</p>
-    <p><span>Last updated:</span> December 13, 2026</p>
-    <p><span>Publisher:</span> [Your full name], operating as Abrik</p>
-    <p><span>Privacy contact:</span> <a href="mailto:abriknath@gmail.com">abriknath@gmail.com</a></p>
-  </div>
+    <section class="card" aria-labelledby="about-heading">
+      <h2 id="about-heading">About this policy</h2>
+      <p>Arrow Silhouette Escape (the “App”) is published by Abrik Studio and is <strong>not designed for children</strong>. It is intended for teen and adult audiences aged 13 and older (13+). It has no user accounts, login, or in-app purchases.</p>
+      <p>The App does not collect direct identity details such as a user's name or email address. AdMob may collect device identifiers and diagnostics as described below.</p>
+    </section>
 
-  <p>This policy explains how the Android version of Arrow Silhouette Escape (the “App”) handles information. The publisher named above is responsible for the App’s practices described here.</p>
+    <section class="card" aria-labelledby="local-heading">
+      <h2 id="local-heading">Information stored on your device</h2>
+      <p>The App saves gameplay progress and preferences in its private storage. This may include current and unlocked levels, stars, hints and milestones, completed-level count, advertising cooldowns, Zen Mode, and sound, music, and haptics preferences. The App also stores whether you accepted the current Terms of Use and Privacy Policy, together with the acceptance time.</p>
+      <p>This information is used to provide gameplay and remember your settings. It is not sent to the publisher, and the App does not provide accounts or cloud saves. It remains on your device until you clear the App's storage or uninstall the App. Android app backup is disabled.</p>
+    </section>
 
-  <h2>Information stored on your device</h2>
-  <p>The App stores gameplay progress and settings in its private storage. This includes your current and unlocked levels, stars, hint balance and milestones, completed-level count, ad-related cooldowns, Zen Mode setting, and sound, music, and haptics preferences. The App also stores whether you accepted the current versions of the Terms of Use and this Privacy Policy, together with the acceptance time.</p>
-  <p>This information is used to provide gameplay, remember your settings, and apply the App’s features. The App does not send this save data to the publisher and does not provide a game account or cloud-save service. The data remains on your device until you clear the App’s storage or uninstall the App. The Android build is configured to disable app backup.</p>
+    <section class="card" aria-labelledby="ads-heading">
+      <h2 id="ads-heading">Advertising and consent services</h2>
+      <p>The App uses Google Mobile Ads (AdMob) to show banner, rewarded, and interstitial ads. It also uses Google's User Messaging Platform (UMP) to present consent messages where applicable. AdMob uses its standard ad request configuration. Ad content and personalization are subject to Google's ad settings, applicable consent choices, and your location.</p>
+      <p>When these services operate, Google and its service providers may process:</p>
+      <ul>
+        <li>IP address, which may be used to estimate general location;</li>
+        <li>App and advertising activity, such as launches, taps, impressions, clicks, and video views;</li>
+        <li>diagnostics, including crash information, launch time, hangs, and energy use; and</li>
+        <li>device and advertising identifiers used by the SDK, such as the Android Advertising ID and App Set ID, where available.</li>
+      </ul>
+      <div class="notice">
+        <strong>How this information is used</strong>
+        Google says Mobile Ads SDK data may be used for ad delivery and measurement, analytics, app and SDK functionality, and fraud prevention. Ad personalization depends on user settings, consent choices, location, and Google's configuration. The publisher does not use advertising identifiers for its own analytics or profiling.
+      </div>
+      <p style="margin-top:18px">Google states that data collected by the Google Mobile Ads SDK is encrypted in transit using TLS. For details, read Google's <a href="https://policies.google.com/privacy">Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites">information about data from apps that use Google services</a>, and <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Play data disclosure for AdMob</a>.</p>
+    </section>
 
-  <h2>Advertising and consent services</h2>
-  <p>The App integrates Google Mobile Ads (AdMob) for banner, rewarded, and interstitial advertising, and Google’s User Messaging Platform (UMP) for consent messages where applicable. When these SDKs operate, Google and its service providers may automatically collect and process information such as:</p>
-  <ul>
-    <li>IP address, which may be used to estimate general location;</li>
-    <li>App activity and ad interactions, such as launches, taps, impressions, clicks, and video views;</li>
-    <li>diagnostic and performance information, such as crash data, launch time, hangs, and energy use; and</li>
-    <li>device or advertising identifiers, such as the Android Advertising ID and App Set ID.</li>
-  </ul>
-  <p>This information may be used to deliver and measure ads, limit ad frequency, detect fraud, and operate and improve the advertising services. Whether ads are personalized depends on your location, applicable consent choices, device settings, and Google’s configuration. The publisher does not receive the App’s local save file through these SDKs. Google describes its practices in its <a href="https://policies.google.com/privacy">Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites">information about how Google uses data from apps that use its services</a>, and <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Mobile Ads SDK disclosure</a>.</p>
+    <section class="card" aria-labelledby="sharing-heading">
+      <h2 id="sharing-heading">Sharing, security, and retention</h2>
+      <p>The publisher does not sell personal information or share the local game-save file. Google and its service providers process information collected through AdMob and UMP to provide, secure, measure, and improve those services and prevent fraud. Google handles that information under its own security and retention practices.</p>
+      <p>The publisher does not keep a copy of local save data. Local data is removed when you clear the App's storage or uninstall it.</p>
+    </section>
 
-  <h2>Sharing</h2>
-  <p>The publisher does not sell personal information. The publisher does not share the local game-save file. Google and its service providers process information collected through AdMob and UMP as described in Google’s policies and to provide, secure, measure, and improve those services and prevent fraud.</p>
+    <section class="card" aria-labelledby="permissions-heading">
+      <h2 id="permissions-heading">Permissions and location</h2>
+      <p>The App does not use GPS or request device location permission for advertising. Gameplay does not require access to contacts, camera, microphone, photos, or personal files. Google may estimate general location from an IP address as described above.</p>
+    </section>
 
-  <h2>Permissions and location</h2>
-  <p>Gameplay does not require precise location, contacts, camera, microphone, or access to personal photos or files. The App does not use GPS or request device location permission for advertising. Google may estimate general location from an IP address as described above.</p>
+    <section class="card" aria-labelledby="choices-heading">
+      <h2 id="choices-heading">Your choices</h2>
+      <ul>
+        <li>Change sound, music, and haptics preferences in the App.</li>
+        <li>Respond to consent messages from UMP where applicable.</li>
+        <li>Delete saved progress and preferences by clearing the App's storage or uninstalling it.</li>
+      </ul>
+    </section>
 
-  <h2>Your choices</h2>
-  <ul>
-    <li>Change sound, music, and haptics settings in the App.</li>
-    <li>Respond to consent choices presented by UMP where applicable. You can also reset or limit the Android Advertising ID in your device settings; menu names vary by Android version.</li>
-    <li>Delete locally stored progress and settings by clearing the App’s storage or uninstalling it.</li>
-  </ul>
+    <section class="card" aria-labelledby="audience-heading">
+      <h2 id="audience-heading">Audience and Google Play information</h2>
+      <p>The App is not designed for children and is intended for teen and adult audiences aged 13 and older (13+). The Play Console target age groups should be selected to match the App's design and intended audience, starting at age 13.</p>
+      <p>The Play Console listing should declare that the App contains ads, provide no special login instructions, and state that in-app purchases are not offered. The IARC questionnaire must be completed accurately for the App's actual content and features; resulting ratings are determined by the questionnaire and rating authorities. See Google's <a href="https://support.google.com/googleplay/android-developer/answer/9867159">target audience guidance</a>, <a href="https://support.google.com/googleplay/android-developer/answer/10144311">Data Safety requirements</a>, and <a href="https://support.google.com/googleplay/android-developer/answer/9859655">content rating guidance</a>.</p>
+    </section>
 
-  <h2>Your rights</h2>
-  <p>Depending on where you live, you may have rights over personal information, such as asking questions about how it is handled or withdrawing consent you previously gave. The publisher does not hold your gameplay data, and information processed by Google through AdMob and UMP is controlled through the consent choices above and your Google account’s ad settings. For any privacy question or request, email <a href="mailto:abriknath@gmail.com">abriknath@gmail.com</a>.</p>
+    <section class="card" aria-labelledby="changes-heading">
+      <h2 id="changes-heading">Changes to this policy</h2>
+      <p>This policy may be updated when the App or its information practices change. The date at the top identifies the current version. If an update requires renewed in-App acceptance, the App may ask you to accept the revised documents before continuing.</p>
+    </section>
 
-  <h2>Children</h2>
-  <p>The App does not ask players to submit personal information directly. The current ad-request configuration does not mark requests as child-directed or as directed to users under the age of consent. The publisher has not represented the App as designed for children. Before offering or directing the App to children, the publisher must assess applicable requirements and update the audience settings, advertising and consent configuration, disclosures, and store declarations as needed.</p>
-
-  <h2>Security and retention</h2>
-  <p>Local game data is stored in the App’s private device storage and is retained until you clear that storage or uninstall the App. Information processed by Google through its advertising and consent services is handled under Google’s security and retention practices. The publisher does not maintain a copy of local save data.</p>
-
-  <h2>Changes to this policy</h2>
-  <p>This policy may be updated when the App or its data practices change. The “Last updated” date above identifies the current version. If a change requires renewed in-App acceptance, the App may ask you to accept the updated documents before continuing.</p>
-
-  <h2>Contact</h2>
-  <p>For privacy questions, contact <strong><a href="mailto:abriknath@gmail.com">abriknath@gmail.com</a></strong>. The publisher is <strong>[Your full name], operating as Abrik</strong>.</p>
-</main>
+    <section class="card contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p>For privacy questions, contact the publisher, Abrik Studio, at <a href="mailto:abrik.nath@gmail.com">abrik.nath@gmail.com</a>.</p>
+    </section>
+    <footer>
+      <nav class="site-nav" aria-label="Legal pages">
+        <a href="privacy-policy.html" aria-current="page">Privacy Policy</a>
+        <a href="terms-and-conditions.html">Terms and Conditions</a>
+      </nav>
+      <p class="footer-label">Arrow Silhouette Escape · Privacy Policy</p>
+    </footer>
+  </main>
 </body>
 </html>
